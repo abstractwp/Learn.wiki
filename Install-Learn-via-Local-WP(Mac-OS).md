@@ -5,17 +5,21 @@ If you don't want to install WP Learn via docker, you can use LocalWP as alterna
 ### Pull Learn git repository.
 On terminal go to your LocalWP sites folder(Default of LocalWP is ~/Local Sites)
 
-`git clone git@github.com:abstractwp/Learn.git learn # Clone to **learn** folder (~/Local Sites/learn).`
-`cd learn`
-`git checkout trunk`
-`yarn && composer install && yarn workspaces run build`
+```
+git clone git@github.com:abstractwp/Learn.git learn # Clone to **learn** folder (~/Local Sites/learn).
+cd learn
+git checkout trunk
+yarn && composer install && yarn workspaces run build
+```
 
 ### Create LocalWP site.
 On LocalWP, create new site (e.g wplearn). Once the site created, click on **Open site shell** 
 
-`rm -rf wp-content # remove default wp-content folder`
-`ln -s ~/Local Sites/learn/wp-content wp-content # Create symlink for wp-content folder`
-`ln -s ~/Local Sites/learn/.wp-env .wp-env # Create symlink for database import later.`
+```
+rm -rf wp-content # remove default wp-content folder
+ln -s ~/Local Sites/learn/wp-content wp-content # Create symlink for wp-content folder
+ln -s ~/Local Sites/learn/.wp-env .wp-env # Create symlink for database import later.
+```
 
 ### Setup site
 Download https://gist.github.com/danhthong/ae4bfef820b693a09354c60d08c86da2 to public folder (wp-learn-local.sh)
