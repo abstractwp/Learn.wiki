@@ -6,11 +6,25 @@ If you don't want to install WP Learn via docker, you can use LocalWP as alterna
 On terminal go to your LocalWP sites folder(Default of LocalWP is ~/Local Sites)
 
 ```
-git clone git@github.com:abstractwp/Learn.git learn # Clone to **learn** folder (~/Local Sites/learn).
+git clone git@github.com:abstractwp/Learn.git learn # Clone to learn folder (~/Local Sites/learn).
 cd learn
 git checkout trunk
 yarn && composer install && yarn workspaces run build
 ```
+
+**If yarn not install dependencies of node for plugin & theme we must manually to install as below **
+
+```
+cd ~/Local Sites/learn/wp-content/plugins/wporg-learn
+npm install
+cd ~/Local Sites/learn/wp-content/mu-plugins/pub/locale-switcher
+npm install
+cd ~/Local Sites/learn/wp-content/themes/pub/wporg-learn-2020
+npm install
+```
+Then back to root folder `~/Local Sites/learn/` and run `yarn workspaces run build` again.
+
+
 
 ### Create LocalWP site.
 On LocalWP, create new site (e.g wplearn). Once the site created, click on **Open site shell** 
