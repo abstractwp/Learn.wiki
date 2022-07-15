@@ -12,7 +12,7 @@ git checkout trunk
 yarn && composer install && yarn workspaces run build
 ```
 
-**If yarn not install dependencies of node for plugin & theme we must manually to install as below **
+**If yarn not install dependencies of node for plugin & theme we must manually to install as below**
 
 ```
 cd ~/Local Sites/learn/wp-content/plugins/wporg-learn
@@ -39,4 +39,4 @@ ln -s ~/Local Sites/learn/.wp-env .wp-env # Create symlink for database import l
 Download https://gist.github.com/danhthong/ae4bfef820b693a09354c60d08c86da2 to public folder (wp-learn-local.sh)
 run `./wp-learn-local.sh`. 
 
-
+Right now we can continue on `learn` repository and check the site by LocalWP.
